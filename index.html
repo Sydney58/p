@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Princess ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Nunito:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating hearts (background layer) -->
+    <div class="hearts-bg" aria-hidden="true">
+        <span class="heart-float">💗</span>
+        <span class="heart-float">💕</span>
+        <span class="heart-float">❤️</span>
+        <span class="heart-float">💖</span>
+        <span class="heart-float">💓</span>
+        <span class="heart-float">💗</span>
+        <span class="heart-float">💕</span>
+        <span class="heart-float">❤️</span>
+    </div>
+
+    <!-- PAGE 1 — Landing -->
+    <section id="landing" onclick="goNext()" role="button" aria-label="Enter love page">
+        <div class="flowers-row" aria-hidden="true">
+            <div class="flower">🌸</div>
+            <div class="flower">🌷</div>
+            <div class="flower">🌹</div>
+        </div>
+        <h1 class="landing-title">For My Princess</h1>
+        <p class="tap">Tap anywhere ❤️</p>
+    </section>
+
+    <!-- PAGE 2 — Love letter -->
+    <section id="lovePage" aria-label="Love letter" hidden>
+        <div class="confetti-container" id="confettiContainer" aria-hidden="true"></div>
+        <div class="card">
+            <h1 class="card-heading">Hey Beautiful 💖</h1>
+            <p id="message" class="message-text" aria-live="polite"></p>
+            <div class="btn-group">
+                <button class="btn-yes" onclick="showLove()" id="yesBtn">YES 💕</button>
+                <button class="btn-no" id="noBtn" aria-label="No">No 😅</button>
+            </div>
+            <p id="response" class="response-text" aria-live="polite"></p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
